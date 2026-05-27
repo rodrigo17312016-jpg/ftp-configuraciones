@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Actualizador Nisira - Cambiar estado de orden</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>🔄 Actualizador de Órdenes Nisira</h1>
+            <p>Revertir orden de <strong>"Atendido Total"</strong> a <strong>"Aprobado"</strong> para permitir edición.</p>
+            
+            <form id="orderForm">
+                <div class="input-group">
+                    <label for="orderNumber">Número de Orden de Compra:</label>
+                    <input type="text" id="orderNumber" name="orderNumber" placeholder="Ej: OC-12345" required autofocus>
+                </div>
+                <button type="submit" id="submitBtn">✔️ Actualizar estado</button>
+            </form>
+            
+            <div id="message" class="message"></div>
+            <div class="footer">⚠️ La orden debe estar actualmente en "Atendido Total" para que el cambio sea efectivo.</div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
